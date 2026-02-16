@@ -40,18 +40,18 @@ app.get('/students/:id',(req,res) =>{
 
 
 // Extract only names (map)
-app.get('/students/:name',(req,res) =>{
-    const n = students.map(u => u.name);
-    if(!n) return res.status(404).send('Student not found');
-    res.send(n);
-});
+// app.get('/students/:name',(req,res) =>{
+//     const n = students.map(u => u.name);
+//     if(!n) return res.status(404).send('Student not found');
+//     res.send(n);
+// });
 
-//Get students above age 21 (filter)
-app.get('/students/above21',(req,res) =>{
-    const above21 = students.filter(u => u.age > 21);
-    if(!above21){return res.status(404).send('Student not found')};
-    res.send(above21);
-});
+// //Get students above age 21 (filter)
+// app.get('/students/above21',(req,res) =>{
+//     const above21 = students.filter(u => u.age > 21);
+//     if(!above21){return res.status(404).send('Student not found')};
+//     res.send(above21);
+// });
 
 //=========update==============
 
